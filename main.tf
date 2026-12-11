@@ -2,12 +2,12 @@
 ## defaults
 ################################################################################
 terraform {
-  required_version = ">= 1.4, < 2.0.0"
+  required_version = ">= 1.17.0"
 
   required_providers {
     aws = {
       source  = "hashicorp/aws"
-      version = ">= 4.0, < 6.0"
+      version = "~> 6.0"
     }
   }
 }
@@ -15,7 +15,7 @@ terraform {
 
 module "budgets" {
   source  = "cloudposse/budgets/aws"
-  version = "0.4.1"
+  version = "0.8.1"
 
 
   budgets = var.budgets
